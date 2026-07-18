@@ -131,12 +131,6 @@ Evaluate the classifier using:
 
 ---
 
-## 🏁 Conclusion
-
-This project highlights how **Decision Trees** can easily overfit when allowed to grow without constraints. By comparing different tree configurations, it demonstrates the importance of controlling model complexity to achieve better generalization and reliable performance on unseen data.
-
----
-
 ## 💻 Technologies Used
 
 - Python
@@ -144,3 +138,9 @@ This project highlights how **Decision Trees** can easily overfit when allowed t
 - Pandas
 - Matplotlib
 - Scikit-Learn
+
+---
+
+## 🏁 Conclusion
+
+This project highlights how **Decision Trees** can easily overfit when allowed to grow without constraints. By comparing different tree configurations, it demonstrates the importance of controlling model complexity to achieve better generalization and reliable performance on unseen data.
